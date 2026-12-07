@@ -34,13 +34,6 @@
 | [**cs2-demo-analyzer**](https://github.com/JV-DM/cs2-demo-analyzer) | Parses CS2 demos to dig into players' and teams' patterns |
 | [**waybar-claude-usage**](https://github.com/JV-DM/waybar-claude-usage) | Waybar module showing Claude Code session & weekly usage % |
 
-### 📊 Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=JV-DM&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JV-DM&layout=compact&hide_border=true&theme=transparent" />
-</p>
-
 ---
 
 <p align="center"><i>Always up for talking about AI agents, weird hardware ideas or CS2 🎯</i></p>
